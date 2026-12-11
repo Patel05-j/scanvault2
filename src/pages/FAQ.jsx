@@ -94,7 +94,7 @@ export default function FAQ() {
           <div className="split split--wide-right split--start">
             <Reveal>
               <SectionTitle
-                eyebrow="Before you ask"
+               eyebrow="Before you ask"
                 title="Read this if you only have one minute"
                 text="ScanVault is a document scanning system, not a photo gallery with a login screen. It has three role boundaries, a folder hierarchy and enforced capacity limits."
               />
